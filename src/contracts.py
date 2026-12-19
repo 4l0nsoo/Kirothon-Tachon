@@ -26,6 +26,10 @@ from typing import Literal, TypedDict
 
 DetType = Literal["EMAIL", "PHONE_CO", "NIT", "CARD", "ID_CO"]
 
+class PageText(TypedDict):
+    page: int
+    text: str
+
 
 class Detection(TypedDict):
     id: str  # único y estable: "p0-EMAIL-0"
