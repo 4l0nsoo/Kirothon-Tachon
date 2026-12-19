@@ -1,0 +1,211 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Crear el módulo con `mask_value`": [
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714759628
+      },
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714813515
+      }
+    ],
+    "1.2 Implementar `generate_report`": [
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714821188
+      },
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714854723
+      }
+    ],
+    "1.3 Implementar `count_matches`": [
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714860134
+      },
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714879815
+      }
+    ],
+    "1.4 Implementar `inspect_pdf`": [
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714886506
+      },
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714906941
+      }
+    ],
+    "1.5 Implementar `default_selection`, `group_by_type` y `apply_selection`": [
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714913015
+      },
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714931075
+      }
+    ],
+    "1.6 Implementar `TYPE_COLORS` y `render_preview`": [
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714938425
+      },
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714966482
+      }
+    ],
+    "1.7 Checkpoint: revisar `src/report_generator.py`": [
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797714973256
+      },
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715009519
+      }
+    ],
+    "1. Implementar `src/report_generator.py`": [
+      {
+        "executionId": "fe13d306-e768-4a74-9271-cbb2d2cefcd6",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715009612
+      }
+    ],
+    "2.1 Cargar módulos con fallback de demostración": [
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715117876
+      },
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715205113
+      }
+    ],
+    "2.2 Indicador de procesamiento local y banner de demostración": [
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715211807
+      },
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715235653
+      }
+    ],
+    "2.3 Carga de PDF e información del archivo": [
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715244582
+      },
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715344797
+      }
+    ],
+    "2.4 Manejo de errores sin trazas": [
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715352039
+      },
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715451070
+      }
+    ],
+    "2.5 Lista de detecciones con casillas": [
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715459315
+      },
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715493203
+      }
+    ],
+    "2.6 Vista previa con cajas de color": [
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715501819
+      },
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715722566
+      }
+    ],
+    "2.7 Botón «Redactar» y descarga": [
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715731481
+      },
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715822404
+      }
+    ],
+    "2.8 Panel «Prueba de copiado»": [
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797715832347
+      },
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797716043562
+      }
+    ],
+    "2.9 Informe de verificación": [
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797716053811
+      },
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797716371257
+      }
+    ],
+    "2.10 Checkpoint: flujo de punta a punta en `app.py`": [
+      {
+        "executionId": "b7bb85e1-faf7-49ab-bffd-afb5164fa505",
+        "chatSessionId": "sess_38e19ade-4b8b-4eb2-aafd-fecd920668c5",
+        "timestamp": 1797716381326
+      }
+    ]
+  }
+}
