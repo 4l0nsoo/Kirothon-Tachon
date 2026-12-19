@@ -122,16 +122,16 @@ Reglas que aplican a todas las tareas:
     - _Requirements: 1.1, 2.1, 3.1, 4.1, 5.1, 6.1, 7.1, 8.1_
 
 - [ ] 3. Verificación final
-  - [ ] 3.1 Ejecutar las pruebas existentes
+  - [x] 3.1 Ejecutar las pruebas existentes
     - Ejecutar `pytest -q` y confirmar que el resultado no empeora respecto a antes de esta spec.
     - _Requirements: 4.1, 5.1_
 
-  - [ ] 3.2 Confirmar archivos modificados y dependencias
+  - [x] 3.2 Confirmar archivos modificados y dependencias
     - `git status --short` y `git diff --stat`: solo `app.py` y `src/report_generator.py` cambiados (más esta spec en `.kiro/specs/interfaz-informe/`). Ninguno de `src/contracts.py`, `src/text_extractor.py`, `src/redactor.py` ni `tests/`.
     - Confirmar que `requirements.txt` no cambió.
     - _Requirements: 1.1, 6.1_
 
-  - [ ] 3.3 Revisión de privacidad y frases
+  - [x] 3.3 Revisión de privacidad y frases
     - `Select-String` en `app.py` y `src/report_generator.py`: sin `print(`, sin `logging` ni `logger` con `["value"]` o `.value`, sin `str(e)` hacia la interfaz.
     - `Select-String` de «100 %», «100%», «elimina todo rastro» y «Ley 1581» en `app.py` y `report_generator.py`: cero resultados.
     - Confirmar que `.streamlit/config.toml` mantiene `gatherUsageStats = false`.
