@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "pytest al guardar",
+      "trigger": "PostFileSave",
+      "timeout": 120,
+      "description": "Ejecuta pytest -q cuando se guarda un archivo Python de src/ o tests/.",
+      "matcher": "(src|tests)[\\\\/].*\\.py$",
+      "action": {
+        "type": "command",
+        "command": "python -m pytest -q"
+      }
+    }
+  ]
+}

@@ -77,3 +77,12 @@ def test_normalize_tipo_desconocido(data_type: str) -> None:
 def test_normalize_vacio() -> None:
     assert normalize("", "EMAIL") == ""
     assert normalize("", "CARD") == ""
+
+
+def test_luhn_y_nit_validos_e_invalidos() -> None:
+    """Vectores del plan: tarjetas de prueba públicas y el NIT público 800197268."""
+    for valida in ("4111111111111111", "378282246310005", "5555555555554444"):
+        assert luhn_ok(valida) is True
+    assert luhn_ok("4111111111111112") is False
+    assert nit_dv_ok("800197268", "4") is True
+    assert nit_dv_ok("800197268", "5") is False
