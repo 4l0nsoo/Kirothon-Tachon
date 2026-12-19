@@ -9,10 +9,9 @@ Funciones:
 """
 
 import pymupdf
-from src.contracts import PageText
 
 
-def extract_text(pdf_bytes: bytes) -> list[PageText]:
+def extract_text(pdf_bytes: bytes) -> list[dict]:
     """
     Extrae el texto de cada página del PDF.
     
@@ -35,7 +34,7 @@ def extract_text(pdf_bytes: bytes) -> list[PageText]:
             raise ValueError("El PDF está cifrado y no se puede procesar")
         
         # Extraer texto de cada página
-        pages_text: list[PageText] = []
+        pages_text: list[dict] = []
         has_text = False
         
         for page_num in range(len(doc)):
@@ -63,7 +62,7 @@ def extract_text(pdf_bytes: bytes) -> list[PageText]:
     except Exception as e:
         if isinstance(e, ValueError):
             raise
-        raise ValueError(f"Error al procesar el PDF: {str(e)}")
+        raise ValueError("Error al procesar el PDF") from None
 
 
 def locate_value(pdf_bytes: bytes, page: int, value: str) -> list[list[float]]:
@@ -112,4 +111,4 @@ def locate_value(pdf_bytes: bytes, page: int, value: str) -> list[list[float]]:
     except Exception as e:
         if isinstance(e, ValueError):
             raise
-        raise ValueError(f"Error al buscar en el PDF: {str(e)}")
+        raise ValueError("Error al buscar en el PDF") from None

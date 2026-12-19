@@ -73,7 +73,8 @@ def redact_pdf(pdf_bytes: bytes, detections: list[Detection]) -> bytes:
             # Esto elimina el texto realmente, no solo lo tapa
             page.apply_redactions(
                 images=pymupdf.PDF_REDACT_IMAGE_NONE,  # No tocar imágenes
-                graphics=pymupdf.PDF_REDACT_IGNORE_TEXT  # Solo texto
+                graphics=pymupdf.PDF_REDACT_LINE_ART_NONE,  # No tocar gráficos vectoriales
+                text=pymupdf.PDF_REDACT_TEXT_REMOVE,  # Eliminar texto realmente
             )
         
         # Limpiar metadatos
@@ -95,7 +96,7 @@ def redact_pdf(pdf_bytes: bytes, detections: list[Detection]) -> bytes:
     except Exception as e:
         if isinstance(e, ValueError):
             raise
-        raise ValueError(f"Error al redactar el PDF: {str(e)}")
+        raise ValueError("Error al redactar el PDF") from None
 
 
 def _clean_metadata(doc: pymupdf.Document) -> None:
